@@ -1,0 +1,6 @@
+MIT License
+
+Copyright © 2026 CyberDudeBivash Pvt. Ltd.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy...
+(Standard MIT; customize as needed)

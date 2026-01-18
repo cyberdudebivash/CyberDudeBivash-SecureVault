@@ -1,0 +1,18 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:////app/securevault.db
+      - SECRET_KEY=cyberdudebivash_secret_key_2026_change_me_in_prod
+    depends_on:
+      - redis
+    volumes:
+      - ./securevault.db:/app/securevault.db
+    user: "$$   {UID:-1000}:   $${GID:-1000}"   # Uses your host user/group – crucial!
+
+  redis:
+    image: redis:alpine
+    ports:
+      - "6379:6379"
